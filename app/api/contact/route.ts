@@ -63,6 +63,14 @@ export async function POST(req: NextRequest) {
   const assetType = typeof body.assetType === "string" ? body.assetType.trim().slice(0, 120) : "";
   const dealSize = typeof body.dealSize === "string" ? body.dealSize.trim().slice(0, 80)  : "";
   const message  = typeof body.message  === "string" ? body.message.trim().slice(0, 4000) : "";
+  const location = typeof body.location === "string" ? body.location.trim().slice(0, 120) : "";
+  const revenueRange = typeof body.revenueRange === "string" ? body.revenueRange.trim().slice(0, 80) : "";
+  const timeline = typeof body.timeline === "string" ? body.timeline.trim().slice(0, 80) : "";
+  const source = typeof body.source === "string" ? body.source.trim().slice(0, 80) : "";
+  const optionalRow = (label: string, value: string) =>
+    value
+      ? `<tr><td style="padding:8px 0;color:#9ca3af;"><strong style="color:#fff;">${label}:</strong></td><td style="padding:8px 0;">${escapeHtml(value)}</td></tr>`
+      : "";
 
   if (!name || !email || !message) {
     return NextResponse.json({ ok: false, error: "Missing required fields" }, { status: 400 });
@@ -89,6 +97,7 @@ export async function POST(req: NextRequest) {
         <tr><td style="padding:8px 0;color:#9ca3af;"><strong style="color:#fff;">Role:</strong></td><td style="padding:8px 0;">${escapeHtml(role) || "Not specified"}</td></tr>
         <tr><td style="padding:8px 0;color:#9ca3af;"><strong style="color:#fff;">Asset Type:</strong></td><td style="padding:8px 0;">${escapeHtml(assetType) || "Not specified"}</td></tr>
         <tr><td style="padding:8px 0;color:#9ca3af;"><strong style="color:#fff;">Deal Size:</strong></td><td style="padding:8px 0;">${escapeHtml(dealSize) || "Not specified"}</td></tr>
+        ${optionalRow("Location", location)}${optionalRow("Revenue / EBITDA", revenueRange)}${optionalRow("Timeline", timeline)}${optionalRow("Heard About Us", source)}
       </table>
       <div style="margin-top:16px;padding:16px;background:#111;border-radius:8px;">
         <strong style="color:#EAB308;">Message:</strong>
