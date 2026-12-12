@@ -27,6 +27,7 @@ interface FormData {
   location: string;
   revenueRange: string;
   timeline: string;
+  source: string;
   message: string;
 }
 
@@ -41,6 +42,7 @@ export function Contact() {
     location: "",
     revenueRange: "",
     timeline: "",
+    source: "",
     message: "",
   });
   const [submitted, setSubmitted] = useState(false);
@@ -299,7 +301,22 @@ export function Contact() {
                       </SelectContent>
                     </Select>
                   </div>
-                  <div className="hidden sm:block" />
+                  <div className="space-y-2">
+                    <Label htmlFor="contact-11" className="text-gray-300 text-sm">How Did You Hear About Us?</Label>
+                    <Select onValueChange={(v) => handleChange("source", v)}>
+                      <SelectTrigger id="contact-11" className="bg-[#151515] border-[#252525] text-white focus:border-yellow-500/50">
+                        <SelectValue placeholder="Select one" />
+                      </SelectTrigger>
+                      <SelectContent className="bg-[#1a1a1a] border-[#2a2a2a]">
+                        <SelectItem value="instagram">Instagram</SelectItem>
+                        <SelectItem value="facebook">Facebook</SelectItem>
+                        <SelectItem value="google">Google / Search</SelectItem>
+                        <SelectItem value="linkedin">LinkedIn</SelectItem>
+                        <SelectItem value="referral">Referral</SelectItem>
+                        <SelectItem value="other">Other</SelectItem>
+                      </SelectContent>
+                    </Select>
+                  </div>
                 </div>
 
                 <div className="space-y-2">
