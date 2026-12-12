@@ -144,6 +144,22 @@ export default function AnalyzeBusinessAcquisitionPage() {
             <a href="tel:9726946407" className="inline-block border border-yellow-400/30 hover:border-yellow-400/60 text-yellow-400 font-semibold px-6 py-3 rounded-lg text-sm transition-colors text-center">Call 972.694.6407</a>
           </div>
         </div>
+
+        <p className="text-gray-400 text-sm mt-8 text-center">
+          Want to learn the Equity Carry Method in depth?{" "}
+          <a
+            href="https://www.skool.com/equity-carry-academy-3337/about?ref=ada35b20dfb04c6f8cae5ac77f88d79f"
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            className="text-yellow-400 hover:text-yellow-300 underline underline-offset-2"
+          >
+            Visit Equity Carry Academy
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          <span className="block text-gray-500 text-xs mt-2">
+            Affiliate link: I may earn a commission if you join.
+          </span>
+        </p>
       </div>
     </article>
   );
