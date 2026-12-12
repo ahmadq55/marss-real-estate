@@ -18,6 +18,7 @@ const RESOURCE_PAGES = [
   "ai-tools-2026",
   "analyze-business-acquisition",
   "analyze-commercial-deal",
+  "deal-breakdowns",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
