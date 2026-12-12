@@ -8,6 +8,13 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    href: "/resources/deal-breakdowns",
+    tag: "Deal Breakdowns",
+    title: "Deal Breakdowns: Real Listings, Real Numbers",
+    description: "Real listings taken apart using only the numbers the listing shows. What adds up, what doesn't, and what we ask for before putting a number on a deal.",
+    readTime: "5 min read",
+  },
+  {
     href: "/resources/analyze-commercial-deal",
     tag: "Underwriting Framework",
     title: "How to Analyze a Multifamily or Commercial Deal in Under 15 Minutes",
