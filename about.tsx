@@ -111,7 +111,7 @@ export function About() {
                 </a>
                 <span className="text-gray-400 text-sm hidden sm:inline">&bull;</span>
                 <a
-                  href="https://www.instagram.com/qgate1434/"
+                  href="https://www.instagram.com/marssrealestate/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-yellow-400 text-sm font-medium hover:text-yellow-300 transition-colors group"
