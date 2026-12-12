@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Linkedin, Facebook, Phone, Mail } from "lucide-react";
+import { Linkedin, Facebook, Instagram, Phone, Mail } from "lucide-react";
 
 const company = [
   { label: "About", href: "/#about" },
@@ -69,6 +69,9 @@ export function Footer() {
                 </a>
                 <a href="https://www.facebook.com/1082373624969525" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="text-gray-400 hover:text-yellow-400 transition-colors">
                   <Facebook className="h-4 w-4" />
+                </a>
+                <a href="https://www.instagram.com/marssrealestate/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-gray-400 hover:text-yellow-400 transition-colors">
+                  <Instagram className="h-4 w-4" />
                 </a>
               </div>
             </div>
