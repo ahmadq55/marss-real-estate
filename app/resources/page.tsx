@@ -36,7 +36,7 @@ export default function ResourcesPage() {
       <div className="mb-12">
         <div className="text-yellow-500 text-xs font-bold tracking-[0.3em] uppercase mb-4">Free Resources</div>
         <h1 className="text-4xl font-bold text-white mb-4">Institutional-Grade Guides for Serious Investors</h1>
-        <p className="text-gray-400 text-lg max-w-2xl">Built for commercial real estate professionals and business acquisition specialists. No course. No upsell. Practical frameworks you can deploy on your next deal.</p>
+        <p className="text-gray-400 text-lg max-w-2xl">Built for commercial real estate professionals and business acquisition specialists. Practical frameworks you can deploy on your next deal.</p>
       </div>
       <div className="space-y-6">
         {articles.map((article) => (
@@ -58,6 +58,15 @@ export default function ResourcesPage() {
             </div>
           </Link>
         ))}
+      </div>
+      <div className="mt-10 border border-yellow-900/30 bg-[#0d0d0d] rounded-xl p-7">
+        <div className="flex items-center gap-3 mb-3">
+          <span className="text-xs font-semibold text-yellow-500 bg-yellow-500/10 border border-yellow-500/20 px-2.5 py-0.5 rounded-full">Learn the Method</span>
+        </div>
+        <h2 className="text-xl font-bold text-white mb-2">Want to learn the Equity Carry Method?</h2>
+        <p className="text-gray-400 text-sm leading-relaxed mb-5">Equity Carry Academy is a paid membership that teaches how to find, evaluate and pursue business acquisitions, with weekly live training and a community of people doing deals. There&apos;s also a free Saturday workshop if you want to see it first.</p>
+        <a href="https://www.skool.com/equity-carry-academy-3337/about?ref=ada35b20dfb04c6f8cae5ac77f88d79f" target="_blank" rel="noopener noreferrer sponsored" className="inline-block bg-yellow-400 hover:bg-yellow-300 text-black font-bold px-6 py-3 rounded-lg text-sm transition-colors">Visit Equity Carry Academy<span className="sr-only"> (opens in a new tab)</span></a>
+        <p className="text-gray-500 text-xs mt-4">Affiliate link: I may earn a commission if you join.</p>
       </div>
       <div className="mt-16 bg-gradient-to-br from-[#0d0900] to-[#0a0a0a] border border-yellow-900/30 rounded-2xl p-8 text-center">
         <div className="text-yellow-500 text-xs font-bold tracking-widest uppercase mb-3">Have a Deal?</div>
