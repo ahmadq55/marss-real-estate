@@ -84,6 +84,34 @@ export function Strategy() {
           transaction, and nothing here is a promise of price, tax treatment or
           closing timeline.
         </p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="mt-12 max-w-3xl mx-auto rounded-xl border border-yellow-500/30 bg-[#0f0f0f] p-8 text-center"
+        >
+          <h3 className="text-2xl font-bold text-white mb-3">
+            See Equity Carry deals in the market
+          </h3>
+          <p className="text-gray-400 leading-relaxed mb-6">
+            Want to see what an Equity Carry deal looks like in practice? The
+            Equity Carry Exchange lists operating businesses being sold with
+            their real estate, many with the seller carrying a large share of
+            the price. Some are available now and some are already under
+            contract. Listings stay blind until you sign the Exchange&apos;s NDA.
+          </p>
+          <a
+            href="https://exchange.equitycarrygroup.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-yellow-400 text-black font-semibold px-6 py-3 rounded-lg hover:bg-yellow-300 transition-colors text-sm"
+          >
+            Browse the Equity Carry Exchange
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        </motion.div>
       </div>
     </section>
   );
