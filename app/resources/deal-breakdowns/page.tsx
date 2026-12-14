@@ -121,7 +121,7 @@ export default function DealBreakdownsPage() {
         <h3 className="text-white font-semibold mb-2">What we did about it</h3>
         <p className="text-gray-400 text-sm leading-relaxed mb-6">
           We asked the listing office in writing for the trailing 12-month operating statement and the rent roll on
-          November 10, 2026, and followed up by phone on November 17. As of December 12, 2026, neither has arrived. We
+          November 10, 2026, and followed up by phone on November 17. As of December 15, 2026, neither has arrived. We
           don&apos;t put a number on a deal until we see them.
         </p>
 
@@ -133,6 +133,14 @@ export default function DealBreakdownsPage() {
             className="inline-block bg-yellow-400 hover:bg-yellow-300 text-black font-bold px-6 py-3 rounded-lg text-sm transition-colors text-center"
           >
             Watch the breakdown on Instagram<span className="sr-only"> (opens in a new tab)</span>
+          </a>
+          <a
+            href="https://www.instagram.com/reel/Dg8rFk7T-Cl/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block border border-yellow-400/30 hover:border-yellow-400/60 text-yellow-400 font-semibold px-6 py-3 rounded-lg text-sm transition-colors text-center"
+          >
+            Watch the follow-up<span className="sr-only"> (opens in a new tab)</span>
           </a>
         </div>
       </section>
