@@ -49,6 +49,77 @@ export default function DealBreakdownsPage() {
         </p>
       </div>
 
+        <section className="border border-[#1f1f1f] bg-[#0d0d0d] rounded-2xl p-7 mb-10">
+          <div className="text-yellow-500 text-xs font-bold tracking-widest uppercase mb-2">Breakdown #2</div>
+          <h2 className="text-2xl font-bold text-white mb-3">A 9.5% cap on an empty building</h2>
+          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+            A 321-unit self-storage facility listed at $2,999,999 with seller financing. The cap rate in the headline belongs to income the property does not have yet.
+          </p>
+
+          <h3 className="text-white font-semibold mb-3">What the listing shows</h3>
+          <div className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mb-6">
+            <div className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+              <span className="text-gray-400">Asking price</span>
+              <span className="text-white font-medium">$2,999,999</span>
+            </div>
+            <div className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+              <span className="text-gray-400">Units</span>
+              <span className="text-white font-medium">321</span>
+            </div>
+            <div className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+              <span className="text-gray-400">Occupancy</span>
+              <span className="text-white font-medium">0% (delivered vacant)</span>
+            </div>
+            <div className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+              <span className="text-gray-400">Advertised cap rate</span>
+              <span className="text-white font-medium">9.5%</span>
+            </div>
+            <div className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+              <span className="text-gray-400">Pro forma NOI</span>
+              <span className="text-white font-medium">$285,015</span>
+            </div>
+            <div className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+              <span className="text-gray-400">Expenses listed</span>
+              <span className="text-white font-medium">$218,885</span>
+            </div>
+            <div className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+              <span className="text-gray-400">Expenses itemized as verified</span>
+              <span className="text-white font-medium">$83,182</span>
+            </div>
+          </div>
+
+          <h3 className="text-white font-semibold mb-2">1. Where the 9.5% comes from</h3>
+          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+            The 9.5% is the pro forma NOI of $285,015 divided by the $2,999,999 price. The facility was delivered 100% vacant, so that income is a projection, not a track record.
+          </p>
+
+          <h3 className="text-white font-semibold mb-2">2. The expenses</h3>
+          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+            Expenses are listed at $218,885. Only $83,182 of that is itemized as verified. The other $135,703 (our calculation) is not broken out.
+          </p>
+
+          <h3 className="text-white font-semibold mb-2">3. The seller financing</h3>
+          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+            The listing offers a land contract: around 10% down, 5.75% interest-only, over 3 to 4 years. On roughly $2.7 million financed, that is about $155,250 a year in interest (our calculation), owed from the first month while the building is still filling up.
+          </p>
+
+          <h3 className="text-white font-semibold mb-2">What we would ask for</h3>
+          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+            Lease-up history from comparable facilities nearby, the full expense build behind the $218,885, the land contract terms in writing, and what happens at the end of year 3 or 4 if the building is not stabilized by then.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-3">
+            <a
+              href="https://www.instagram.com/reel/Dg82u54NmuL/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-yellow-400 hover:bg-yellow-300 text-black font-bold px-6 py-3 rounded-lg text-sm transition-colors text-center"
+            >
+              Watch the breakdown on Instagram<span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </div>
+        </section>
+
       <section className="border border-[#1f1f1f] bg-[#0d0d0d] rounded-2xl p-7 mb-10">
         <div className="text-yellow-500 text-xs font-bold tracking-widest uppercase mb-2">Breakdown #1</div>
         <h2 className="text-2xl font-bold text-white mb-3">37 units. Two rent numbers. $201,600 apart.</h2>
