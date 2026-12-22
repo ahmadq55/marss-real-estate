@@ -31,6 +31,152 @@ const rentCompare = [
   { label: "Actual as a share of unit-mix rents", value: "55.9%" },
 ];
 
+type Fact = { label: string; value: string };
+type Point = { title: string; body: string };
+type Breakdown = {
+  number: number;
+  title: string;
+  intro: string;
+  facts: Fact[];
+  points: Point[];
+  ask: string;
+  reelUrl?: string;
+};
+
+const newBreakdowns: Breakdown[] = [
+  {
+    number: 5,
+    title: "97 sites or 99? And income above 100% full",
+    intro:
+      "A mobile home and RV park listed at $5,900,000 with a seller carry. The headline numbers look clean until you add them up.",
+    facts: [
+      { label: "Asking price", value: "$5,900,000" },
+      { label: "Sites in the headline", value: "97" },
+      { label: "Sites in the breakdown", value: "57 MH + 42 RV = 99" },
+      { label: "Advertised cap rate", value: "7.4%" },
+      { label: "Occupancy (as listed)", value: "92%" },
+      { label: "Listed gross income", value: "$665,087" },
+    ],
+    points: [
+      {
+        title: "1. The site count",
+        body: "The headline says 97 sites. The breakdown lists 57 mobile home sites and 42 RV sites, which is 99.",
+      },
+      {
+        title: "2. The income",
+        body: "Gross income is listed at $665,087. Every site full at the top average rents comes to $655,236 (our calculation). At 92% occupancy, the listed income is higher than a full park would bring in.",
+      },
+      {
+        title: "3. The seller carry",
+        body: "The listing shows a $1 million seller carry for 3 years. The broker told us in writing the seller will carry $1 million for 1 year, or $500,000 for 18 months. The first loan behind the carry, its amount, rate and term, is not stated.",
+      },
+    ],
+    ask: "The rent roll by site type, the trailing 12-month operating statement, the first loan's balance, rate and maturity, and the seller carry terms in writing.",
+  },
+  {
+    number: 4,
+    title: "$500,000 more for using the seller's money",
+    intro:
+      "An express car wash sold with its real estate. It has two asking prices, and no revenue or cash flow in the listing.",
+    facts: [
+      { label: "Cash price", value: "$3,500,000" },
+      { label: "Seller-financed price", value: "$4,000,000" },
+      { label: "Seller terms", value: "45% down at 6%" },
+      { label: "Opened", value: "June 2025" },
+      { label: "Revenue", value: "Not listed" },
+      { label: "Cash flow", value: "Not listed" },
+    ],
+    points: [
+      {
+        title: "1. The premium",
+        body: "Seller financing adds $500,000 to the price, 14.3% over the cash price (our calculation).",
+      },
+      {
+        title: "2. The note",
+        body: "With 45% down on $4,000,000, the seller note is about $2.2 million. At 6%, that is about $132,000 a year in interest (our calculation), with no income figures in the listing to show the wash can carry it.",
+      },
+      {
+        title: "3. The pitch",
+        body: "The price is presented as 56% of a seller-reported $6.3 million build cost. What it cost to build is not what the business is worth. Value comes from what it earns.",
+      },
+    ],
+    ask: "Monthly revenue and operating expenses since opening, active memberships and wash volume, the outstanding debt and whether it can be assumed, a separate value for the real estate, and why the seller is exiting so soon after opening.",
+  },
+  {
+    number: 3,
+    title: "19 rooms, $45 a night, $597,528 in income",
+    intro:
+      "A motel listed at $4,500,000 together with retail and apartment space. The room rate and the income figure do not line up on their own.",
+    facts: [
+      { label: "Asking price", value: "$4,500,000" },
+      { label: "Rooms in the headline", value: "19" },
+      { label: "Motel units in the description", value: "20" },
+      { label: "Listed nightly rate", value: "$45" },
+      { label: "Scheduled income", value: "$597,528" },
+      { label: "Cap rate (pro forma)", value: "9.26%" },
+    ],
+    points: [
+      {
+        title: "1. The room count",
+        body: "The headline says 19 rooms. The description calls it a 20-unit motel.",
+      },
+      {
+        title: "2. The rate math",
+        body: "At the listed $45 a night, 19 rooms full every night of the year make $312,075 (our calculation). The listing shows $597,528 in scheduled income, so at least $285,453 of it (our calculation) has to come from the retail and apartment space or from higher room rates. The listing does not break it out.",
+      },
+      {
+        title: "3. The terms",
+        body: "The seller offers a wrap-around mortgage with $400,000 down. The seller's underlying loan is not disclosed, and on a wrap it matters: if the seller stops paying it, the buyer's position is at risk.",
+      },
+    ],
+    ask: "Income split by motel, retail and apartments, actual occupancy and average daily rate, the trailing 12-month operating statement, and the underlying loan's balance, rate, maturity and due-on-sale terms.",
+    reelUrl: "https://www.instagram.com/reel/DhJcfjOA_qi/",
+  },
+];
+
+function BreakdownSection({ b }: { b: Breakdown }) {
+  return (
+    <section className="border border-[#1f1f1f] bg-[#0d0d0d] rounded-2xl p-7 mb-10">
+      <div className="text-yellow-500 text-xs font-bold tracking-widest uppercase mb-2">Breakdown #{b.number}</div>
+      <h2 className="text-2xl font-bold text-white mb-3">{b.title}</h2>
+      <p className="text-gray-400 text-sm leading-relaxed mb-6">{b.intro}</p>
+
+      <h3 className="text-white font-semibold mb-3">What the listing shows</h3>
+      <div className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mb-6">
+        {b.facts.map((f) => (
+          <div key={f.label} className="flex justify-between gap-4 border-b border-[#1a1a1a] py-1.5 text-sm">
+            <span className="text-gray-400">{f.label}</span>
+            <span className="text-white font-medium">{f.value}</span>
+          </div>
+        ))}
+      </div>
+
+      {b.points.map((pt) => (
+        <div key={pt.title}>
+          <h3 className="text-white font-semibold mb-2">{pt.title}</h3>
+          <p className="text-gray-400 text-sm leading-relaxed mb-6">{pt.body}</p>
+        </div>
+      ))}
+
+      <h3 className="text-white font-semibold mb-2">What we would ask for</h3>
+      <p className="text-gray-400 text-sm leading-relaxed mb-6">{b.ask}</p>
+
+      {b.reelUrl && (
+        <div className="flex flex-col sm:flex-row gap-3">
+          <a
+            href={b.reelUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block bg-yellow-400 hover:bg-yellow-300 text-black font-bold px-6 py-3 rounded-lg text-sm transition-colors text-center"
+          >
+            Watch the breakdown on Instagram<span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        </div>
+      )}
+    </section>
+  );
+}
+
 export default function DealBreakdownsPage() {
   return (
     <article className="max-w-3xl mx-auto px-4 sm:px-6 py-16">
@@ -48,6 +194,10 @@ export default function DealBreakdownsPage() {
           . This page keeps the full write-up. Property names, addresses and agent details are left out on purpose.
         </p>
       </div>
+
+      {newBreakdowns.map((b) => (
+        <BreakdownSection key={b.number} b={b} />
+      ))}
 
         <section className="border border-[#1f1f1f] bg-[#0d0d0d] rounded-2xl p-7 mb-10">
           <div className="text-yellow-500 text-xs font-bold tracking-widest uppercase mb-2">Breakdown #2</div>
