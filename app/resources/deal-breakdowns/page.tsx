@@ -101,6 +101,7 @@ const newBreakdowns: Breakdown[] = [
       },
     ],
     ask: "Monthly revenue and operating expenses since opening, active memberships and wash volume, the outstanding debt and whether it can be assumed, a separate value for the real estate, and why the seller is exiting so soon after opening.",
+    reelUrl: "https://www.instagram.com/reel/DhO08_hBBM0/",
   },
   {
     number: 3,
