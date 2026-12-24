@@ -16,6 +16,8 @@ export const metadata: Metadata = {
     url: "/deal-screening-review",
     siteName: "Marss Real Estate",
     type: "website",
+    // Overriding openGraph drops the site-wide preview image, so name it here.
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Marss Real Estate" }],
   },
 };
 
