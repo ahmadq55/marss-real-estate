@@ -12,6 +12,12 @@ const nextConfig = {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 86400,
   },
+  async redirects() {
+    return [
+      // Page from the previous website that search engines still list.
+      { source: "/about-us", destination: "/#about", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
