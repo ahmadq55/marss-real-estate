@@ -48,7 +48,7 @@ const packages = [
     tag: "Ongoing · Priority Access",
     features: [
       "Up to 10 deals/mo screened",
-      "Priority 48-hr turnaround",
+      "Priority turnaround",
       "Capital stack structuring",
       "Negotiation strategy support",
       "Direct access to Ahmad",
