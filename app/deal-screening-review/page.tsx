@@ -272,10 +272,11 @@ export default function DealScreeningReviewPage() {
           <div className="max-w-2xl">
             <h2 className="text-3xl font-bold mb-3">Why it&apos;s free</h2>
             <p className="text-lg leading-relaxed">
-              We look for commercial property and for businesses that own their real estate, and we
-              work with investors and acquisition partners. Reviewing your deal lets us see it. If it
-              looks like a fit, we may contact you about it.
-              You are under no obligation to deal with us.
+              We&apos;re a real estate acquisition group that works with private
+              investors. We look for commercial property and for businesses that own
+              their real estate, and reviewing your deal lets us see it. If your deal
+              looks like a fit, we may contact you about it. You are under no
+              obligation to deal with us.
             </p>
           </div>
           <a
