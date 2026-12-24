@@ -274,7 +274,7 @@ export default function DealScreeningReviewPage() {
             <p className="text-lg leading-relaxed">
               We look for commercial property and for businesses that own their real estate, and we
               work with investors and acquisition partners. Reviewing your deal lets us see it. If it
-              looks like a fit, we may contact you about it, and we may be paid if a deal goes ahead.
+              looks like a fit, we may contact you about it.
               You are under no obligation to deal with us.
             </p>
           </div>
