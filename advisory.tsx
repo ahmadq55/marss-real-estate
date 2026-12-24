@@ -19,7 +19,8 @@ const packages = [
   {
     icon: FileText,
     name: "Deal Screening Review",
-    tag: "One-time · Single Deal",
+    tag: "Free with the proper documents · Single Deal",
+    cta: { label: "Get a Free Review", href: "/deal-screening-review" },
     features: [
       "OM / CIM review",
       "Red flag identification",
@@ -232,12 +233,12 @@ export function Advisory() {
                     </li>
                   ))}
                 </ul>
-                <a href="#advisory-contact">
+                <a href={pkg.cta?.href ?? "#advisory-contact"}>
                   <Button
                     variant="outline"
                     className="w-full border-yellow-500/40 text-yellow-400 hover:bg-yellow-500/10 hover:border-yellow-400 text-sm"
                   >
-                    Contact for Pricing
+                    {pkg.cta?.label ?? "Contact for Pricing"}
                   </Button>
                 </a>
               </motion.div>

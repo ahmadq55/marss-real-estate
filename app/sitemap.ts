@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: BASE_URL, lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: `${BASE_URL}/resources`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${BASE_URL}/deal-screening-review`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
   ];
 
   const acquisitionRoutes: MetadataRoute.Sitemap = ACQUISITION_TYPES.map((type) => ({
