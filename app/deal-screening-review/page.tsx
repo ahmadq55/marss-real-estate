@@ -4,7 +4,7 @@ import { Navbar } from "@/navbar";
 import { Footer } from "@/footer";
 
 const DESCRIPTION =
-  "Send the offering memorandum or CIM with the financials and get a free written review with a Go / No-Go recommendation and the reasons for it.";
+  "Send your deal documents and get a free written review with a Go / No-Go recommendation and the reasons for it.";
 
 export const metadata: Metadata = {
   title: "Free Deal Screening Review | Marss Real Estate",
@@ -30,8 +30,8 @@ const sampleFacts = [
 
 const included = [
   {
-    title: "OM or CIM review",
-    body: "The marketing package read closely, with the seller's claims kept separate from what the documents support.",
+    title: "Document review",
+    body: "Your documents read closely, with any marketing claims kept separate from what the numbers support.",
   },
   {
     title: "Red flags",
@@ -64,7 +64,10 @@ const steps = [
 ];
 
 const documents = [
-  { title: "Required:", body: "the offering memorandum or CIM" },
+  {
+    title: "Required:",
+    body: "the offering memorandum or CIM. If you own the property, you can send 12 months of financials and a rent roll instead.",
+  },
   { title: "Required:", body: "a T-12 or profit and loss statement" },
   { title: "Required if there are tenants:", body: "the rent roll" },
   { title: "If known:", body: "existing debt or seller financing terms" },
@@ -122,8 +125,9 @@ export default function DealScreeningReviewPage() {
               Send us your deal. Get a free written review.
             </h1>
             <p className="text-lg text-gray-300 leading-relaxed">
-              Send the offering memorandum or CIM with the financials behind it. Ahmad Qawasmeh
-              reviews the deal and sends you a written summary with a Go / No-Go recommendation and
+              Send the offering memorandum or CIM with the financials behind it. If you own the
+              property, 12 months of financials and a rent roll are enough. Ahmad Qawasmeh reviews the
+              deal and sends you a written summary with a Go / No-Go recommendation and
               the reasons for it.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -197,7 +201,7 @@ export default function DealScreeningReviewPage() {
           </div>
           <p className="text-gray-300 leading-relaxed max-w-3xl mt-9">
             We never fill a gap with a guess. If a number isn&apos;t in your documents, the report
-            says so and tells you what to ask the seller for.
+            says so and tells you what is needed to fill it.
           </p>
         </div>
       </section>
