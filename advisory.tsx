@@ -19,7 +19,8 @@ const packages = [
   {
     icon: FileText,
     name: "Deal Screening Review",
-    tag: "One-time · Single Deal",
+    tag: "Free with the proper documents · Single Deal",
+    cta: { label: "Get a Free Review", href: "/deal-screening-review" },
     features: [
       "OM / CIM review",
       "Red flag identification",
@@ -47,7 +48,7 @@ const packages = [
     tag: "Ongoing · Priority Access",
     features: [
       "Up to 10 deals/mo screened",
-      "Priority 48-hr turnaround",
+      "Priority turnaround",
       "Capital stack structuring",
       "Negotiation strategy support",
       "Direct access to Ahmad",
@@ -232,12 +233,12 @@ export function Advisory() {
                     </li>
                   ))}
                 </ul>
-                <a href="#advisory-contact">
+                <a href={pkg.cta?.href ?? "#advisory-contact"}>
                   <Button
                     variant="outline"
                     className="w-full border-yellow-500/40 text-yellow-400 hover:bg-yellow-500/10 hover:border-yellow-400 text-sm"
                   >
-                    Contact for Pricing
+                    {pkg.cta?.label ?? "Contact for Pricing"}
                   </Button>
                 </a>
               </motion.div>
@@ -399,7 +400,7 @@ export function Advisory() {
               </Button>
               {error && <p className="text-red-400 text-sm text-center">{error}</p>}
               <p className="text-gray-400 text-xs text-center">
-                We aim to respond promptly once sufficient information is available. Your information is never shared.
+                We aim to respond promptly once sufficient information is available. We ask you before we share your information with anyone else.
               </p>
             </form>
           )}

@@ -332,7 +332,7 @@ export function Contact() {
                   className="w-full bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-6 text-base tracking-wide">
                   {loading ? "Submitting..." : <><span>Submit a Deal</span><Send className="ml-2 h-4 w-4" /></>}
                 </Button>
-                <p className="text-gray-400 text-xs text-center">By submitting, you agree to be contacted by Marss Real Estate. We never share your information.</p>
+                <p className="text-gray-400 text-xs text-center">By submitting, you agree to be contacted by Marss Real Estate. We ask you before we share your information with anyone else.</p>
                 <AdviceDisclaimer variant="inline" />
               </form>
             )}

@@ -8,7 +8,7 @@ import { Input } from "@/input";
 import { Label } from "@/label";
 
 const checklistItems = [
-  { icon: FileText, text: "25-Point Deal Screen (Go / No-Go Framework)" },
+  { icon: FileText, text: "24-Point Deal Screen (Go / No-Go Framework)" },
   { icon: BarChart3, text: "EBITDA / SDE Extraction & Normalization Guide" },
   { icon: Target, text: "Asset-Class Benchmarks & Red Flag Thresholds" },
   { icon: Download, text: "Capital Stack Templates & DSCR Stress Tests" },
@@ -66,7 +66,7 @@ export function EmailOptin() {
               </h2>
               <p className="text-gray-400 leading-relaxed mb-6">
                 The exact framework Marss Real Estate uses to screen every deal in under 60 minutes.
-                25 questions. Go / No-Go scoring. Covers commercial real estate and businesses sold with their real estate,
+                24 questions. Go / No-Go scoring. Covers commercial real estate and businesses sold with their real estate,
                 such as gas stations, car washes and auto dealers.
               </p>
               <div className="space-y-3">
@@ -91,7 +91,7 @@ export function EmailOptin() {
                   <h3 className="text-white text-xl font-bold mb-2">Your Checklist Is Ready</h3>
                   <p className="text-gray-400 text-sm mb-6">
                     Thanks, <span className="text-yellow-400">{name}</span>. Click below to download your
-                    25-point Deal Screening Checklist instantly.
+                    24-point Deal Screening Checklist instantly.
                   </p>
                   <a
                     href="/deal-screening-checklist.pdf"
