@@ -119,7 +119,7 @@ export function EmailOptin() {
                     className="bg-yellow-500 hover:bg-yellow-400 text-black font-bold tracking-wide w-full py-5">
                     {loading ? "Sending..." : <><span>Get Free Download</span><ArrowRight className="ml-2 h-4 w-4" /></>}
                   </Button>
-                  <p className="text-gray-400 text-xs">Instant access. No spam. Your information is never shared.</p>
+                  <p className="text-gray-400 text-xs">Instant access. No spam. We ask you before we share your information with anyone else.</p>
                 </form>
               )}
             </div>
