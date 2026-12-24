@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "../globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { SkipLink } from "@/skip-link";
 
 const inter = Inter({
@@ -16,6 +17,8 @@ export const metadata: Metadata = {
     "Marss Real Estate acquires self-storage, mobile home and RV parks, multifamily and value-add hospitality assets. Texas-focused, with select opportunities nationwide.",
   keywords:
     "real estate acquisition, self-storage acquisition, mobile home park acquisition, RV park acquisition, multifamily acquisition, hotel motel acquisition, Texas real estate, Marss Real Estate",
+  openGraph: { siteName: "Marss Real Estate", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
@@ -52,6 +55,7 @@ export default function RootLayout({
               sameAs: [
                 "https://www.linkedin.com/in/ahmadqawasmeh/",
                 "https://www.facebook.com/1082373624969525",
+                "https://www.instagram.com/marssrealestate/",
               ],
               founder: { "@type": "Person", name: "Ahmad Qawasmeh" },
             }),
@@ -89,6 +93,7 @@ export default function RootLayout({
       <body className={`${inter.variable} font-sans antialiased`}>
         <SkipLink />
         {children}
+        <Analytics />
       </body>
     </html>
   );
