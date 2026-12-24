@@ -68,7 +68,7 @@ const newBreakdowns: Breakdown[] = [
       },
       {
         title: "3. The seller carry",
-        body: "The listing shows a $1 million seller carry for 3 years. The broker told us in writing the seller will carry $1 million for 1 year, or $500,000 for 18 months. The first loan behind the carry, its amount, rate and term, is not stated.",
+        body: "The listing shows a $1 million seller carry for 3 years. The first loan behind the carry, its amount, rate and term, is not stated.",
       },
     ],
     ask: "The rent roll by site type, the trailing 12-month operating statement, the first loan's balance, rate and maturity, and the seller carry terms in writing.",
