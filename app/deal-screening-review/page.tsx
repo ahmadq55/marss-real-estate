@@ -59,7 +59,7 @@ const steps = [
   },
   {
     title: "Get your report.",
-    body: "Delivered within 24 hours of receiving the complete package.",
+    body: "Delivered within one business day of receiving the complete package.",
   },
 ];
 
