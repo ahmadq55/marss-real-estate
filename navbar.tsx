@@ -32,14 +32,14 @@ export function Navbar() {
     <nav
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        scrolled
+        scrolled || isOpen
           ? "bg-black/95 backdrop-blur-md shadow-lg shadow-black/50 border-b border-yellow-900/20"
           : "bg-transparent"
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-18 py-3">
-          <Link href="/" className="flex items-center gap-3 group">
+          <Link href="/" className="flex shrink-0 items-center gap-3 group">
             <Image
               src="https://galaxy-prod.tlcdn.com/gen/user_372EAGt89yD821sKcMySYfKrZna/e9ff5e89-f497-406d-a231-3ce92bbf61ab.jpg"
               alt="Marss Real Estate"
@@ -50,10 +50,10 @@ export function Navbar() {
             />
             <div>
               <div className="text-white font-bold text-base tracking-widest leading-tight">MARSS</div>
-              <div className="text-yellow-500 text-xs tracking-[0.2em] font-medium">REAL ESTATE</div>
+              <div className="text-yellow-500 text-xs tracking-[0.2em] font-medium whitespace-nowrap">REAL ESTATE</div>
             </div>
           </Link>
-          <div className="hidden lg:flex items-center gap-5">
+          <div className="hidden xl:flex items-center gap-5">
             {navLinks.map((link) => (
               <a key={link.href} href={link.href} className="text-sm text-gray-400 hover:text-yellow-400 transition-colors tracking-wide whitespace-nowrap">
                 {link.label}
@@ -66,12 +66,12 @@ export function Navbar() {
               <Button size="sm" className="bg-yellow-500 hover:bg-yellow-400 text-black font-bold tracking-wide px-5">Submit a Deal</Button>
             </Link>
           </div>
-          <button aria-label="Toggle navigation menu" className="lg:hidden text-gray-300 hover:text-white transition-colors" onClick={() => setIsOpen(!isOpen)}>
+          <button aria-label="Toggle navigation menu" className="xl:hidden text-gray-300 hover:text-white transition-colors" onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
         {isOpen && (
-          <div className="lg:hidden py-5 border-t border-gray-800 space-y-1">
+          <div className="xl:hidden py-5 border-t border-gray-800 space-y-1">
             {navLinks.map((link) => (
               <a key={link.href} href={link.href} className="block py-2.5 px-2 text-gray-300 hover:text-yellow-400 transition-colors text-sm tracking-wide" onClick={() => setIsOpen(false)}>
                 {link.label}
