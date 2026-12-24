@@ -400,7 +400,7 @@ export function Advisory() {
               </Button>
               {error && <p className="text-red-400 text-sm text-center">{error}</p>}
               <p className="text-gray-400 text-xs text-center">
-                We aim to respond promptly once sufficient information is available. Your information is never shared.
+                We aim to respond promptly once sufficient information is available. We ask you before we share your information with anyone else.
               </p>
             </form>
           )}

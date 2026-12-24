@@ -365,7 +365,7 @@ export function BrokerPartner() {
               </Button>
               {error && <p className="text-red-400 text-sm text-center">{error}</p>}
               <p className="text-gray-400 text-xs text-center">
-                We never share your information. Broker compensation, where applicable, is discussed and documented in writing.
+                We ask you before we share your information with anyone else. Broker compensation, where applicable, is discussed and documented in writing.
               </p>
             </form>
           )}
