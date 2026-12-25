@@ -78,7 +78,6 @@ const documents = [
 
 const goodFit = [
   "An owner thinking about selling a property, or a business with its real estate",
-  "A broker with a listing or an off-market deal",
   "An investor weighing a deal of $1M to $10M or more",
   "A syndicator underwriting a first or second deal",
   "Buying a business together with its real estate",
@@ -88,7 +87,7 @@ const goodFit = [
 const questions = [
   {
     q: "Who does the review?",
-    a: "Ahmad Qawasmeh, founder of Marss Real Estate. Ahmad handles every engagement directly.",
+    a: "We do. Marss Real Estate handles every review directly.",
   },
   {
     q: "Could you go after my deal?",
@@ -128,9 +127,8 @@ export default function DealScreeningReviewPage() {
             </h1>
             <p className="text-lg text-gray-300 leading-relaxed">
               Send the offering memorandum or CIM with the financials behind it. If you own the
-              property, 12 months of financials and a rent roll are enough. Ahmad Qawasmeh reviews the
-              deal and sends you a written summary with a Go / No-Go recommendation and
-              the reasons for it.
+              property, 12 months of financials and a rent roll are enough. We review the deal and
+              send you a written summary with a Go / No-Go recommendation and the reasons for it.
             </p>
             <div className="flex flex-wrap gap-4">
               <a
