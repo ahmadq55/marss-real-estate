@@ -22,6 +22,7 @@ const audiences = [
 
 const resources = [
   { label: "All Resources", href: "/resources" },
+  { label: "Underwriting Tools", href: "/resources#underwriting-tools" },
   { label: "Self-Storage", href: "/acquisitions/self-storage" },
   { label: "MHP / RV Parks", href: "/acquisitions/mobile-home-rv-parks" },
   { label: "Multifamily", href: "/acquisitions/multifamily" },

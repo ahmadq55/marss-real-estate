@@ -37,6 +37,21 @@ const articles = [
   },
 ];
 
+const products = [
+  {
+    href: "https://payhip.com/b/YT1V7",
+    title: "Marss Deal-Underwriting V1",
+    price: "$50",
+    description: "An Excel workbook for a first look at a property deal. Enter the price, income, expenses and financing to see NOI, cash flow, debt coverage, a stress test and a refinance check.",
+  },
+  {
+    href: "https://payhip.com/b/9zDUE",
+    title: "Workbook + Marss Underwriting Playbook V1",
+    price: "$100",
+    description: "The same workbook, plus an 8-page PDF that shows your AI assistant how to read the deal documents and list the numbers to type in. You check them and enter them yourself.",
+  },
+];
+
 export default function ResourcesPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
@@ -66,6 +81,24 @@ export default function ResourcesPage() {
           </Link>
         ))}
       </div>
+      <section id="underwriting-tools" aria-labelledby="underwriting-tools-heading" className="mt-10 scroll-mt-20 border border-yellow-900/30 bg-[#0d0d0d] rounded-xl p-7">
+        <div className="flex items-center gap-3 mb-3">
+          <span className="text-xs font-semibold text-yellow-500 bg-yellow-500/10 border border-yellow-500/20 px-2.5 py-0.5 rounded-full">Paid Downloads</span>
+        </div>
+        <h2 id="underwriting-tools-heading" className="text-xl font-bold text-white mb-2">Underwrite a property deal yourself</h2>
+        <p className="text-gray-400 text-sm leading-relaxed mb-5">The formulas are already built, so you spend a lot less time on each deal. If you&apos;re new to underwriting, the How to Use tab walks you through it.</p>
+        <div className="grid sm:grid-cols-2 gap-4">
+          {products.map((product) => (
+            <div key={product.href} className="flex flex-col border border-[#1f1f1f] bg-[#0a0a0a] rounded-lg p-5">
+              <h3 className="text-base font-bold text-white mb-1">{product.title}</h3>
+              <p className="text-yellow-400 font-bold mb-3">{product.price}</p>
+              <p className="text-gray-400 text-sm leading-relaxed mb-5 flex-1">{product.description}</p>
+              <a href={product.href} target="_blank" rel="noopener noreferrer" className="inline-block text-center bg-yellow-400 hover:bg-yellow-300 text-black font-bold px-6 py-3 rounded-lg text-sm transition-colors">See what&apos;s included<span className="sr-only"> in {product.title} (opens in a new tab)</span></a>
+            </div>
+          ))}
+        </div>
+        <p className="text-gray-400 text-xs leading-relaxed mt-4">You need the desktop version of Excel, on Windows or Mac. The playbook also needs your own AI account, and we&apos;ve tested it with Claude only. Sold through Payhip. Sales tax may be added at checkout. These are educational tools, not investment, legal, tax or lending advice.</p>
+      </section>
       <div className="mt-10 border border-yellow-900/30 bg-[#0d0d0d] rounded-xl p-7">
         <div className="flex items-center gap-3 mb-3">
           <span className="text-xs font-semibold text-yellow-500 bg-yellow-500/10 border border-yellow-500/20 px-2.5 py-0.5 rounded-full">Learn the Method</span>
