@@ -235,7 +235,9 @@ export function BrokerPartner() {
               </div>
               <h3 className="text-white text-2xl font-bold mb-3">Deal Received</h3>
               <p className="text-gray-400 text-sm leading-relaxed max-w-sm mx-auto">
-                Thank you. We have received your submission and will follow up after review.
+                Thank you. We have received your submission and will follow up after review. Deals that
+                arrive after 3 PM Central, or on a weekend or holiday, are checked the next business day
+                in the morning.
               </p>
             </div>
           ) : (
