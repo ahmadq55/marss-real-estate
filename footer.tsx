@@ -147,6 +147,10 @@ export function Footer() {
           <p className="text-gray-400 text-xs">
             © {new Date().getFullYear()} Marss Real Estate. All rights reserved.
           </p>
+          <div className="flex items-center gap-6 text-xs">
+            <Link href="/privacy" className="text-gray-400 hover:text-gray-200 underline underline-offset-2 transition-colors">Privacy Policy</Link>
+            <Link href="/terms" className="text-gray-400 hover:text-gray-200 underline underline-offset-2 transition-colors">Terms of Use</Link>
+          </div>
           <p className="text-gray-400 text-xs">
             Frisco, Texas · Texas-Focused · Select Markets Nationwide
           </p>

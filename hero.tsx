@@ -43,10 +43,6 @@ export function Hero() {
           backgroundSize: "60px 60px",
         }}
       />
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{ background: "radial-gradient(circle at 50% 38%, rgba(202,168,76,0.07), transparent 55%)" }}
-      />
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
         <motion.div
           initial={false}
@@ -62,17 +58,17 @@ export function Hero() {
           className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6"
         >
           Real Estate{" "}
-          <span className="gold-gradient">Acquisitions</span>
+          <span className="text-yellow-400">Acquisitions</span>
         </motion.h1>
         <motion.p
           initial={false}
-          className="max-w-3xl mx-auto text-xl text-yellow-400 font-medium leading-relaxed mb-4"
+          className="max-w-3xl mx-auto text-xl text-white font-medium leading-relaxed mb-4"
         >
           Texas-focused acquisitions. Select opportunities nationwide.
         </motion.p>
         <motion.p
           initial={false}
-          className="max-w-3xl mx-auto text-lg text-gray-400 leading-relaxed mb-10"
+          className="max-w-3xl mx-auto text-lg text-white leading-relaxed mb-10"
         >
           Marss Real Estate sources, underwrites and acquires income-producing
           and value-add real estate, including businesses with seller-owned real estate included in the acquisition, with a transaction structure built around

@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { FormLegalNote } from "@/form-legal-note";
 import { AdviceDisclaimer } from "@/disclaimer";
 import {
   Select,
@@ -332,7 +333,7 @@ export function Contact() {
                   className="w-full bg-yellow-500 hover:bg-yellow-400 text-black font-bold py-6 text-base tracking-wide">
                   {loading ? "Submitting..." : <><span>Submit a Deal</span><Send className="ml-2 h-4 w-4" /></>}
                 </Button>
-                <p className="text-gray-400 text-xs text-center">By submitting, you agree to be contacted by Marss Real Estate. We ask you before we share your information with anyone else.</p>
+                <FormLegalNote>You also agree to be contacted by Marss Real Estate. We ask you before we share your information with anyone else.</FormLegalNote>
                 <AdviceDisclaimer variant="inline" />
               </form>
             )}

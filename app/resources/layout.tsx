@@ -33,7 +33,9 @@ export default function ResourcesLayout({ children }: { children: React.ReactNod
       <footer className="border-t border-[#1a1a1a] py-8 mt-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-gray-400 text-sm">Marss Real Estate &bull; Frisco, TX &bull; <a href="tel:9726946407" className="hover:text-yellow-400 transition-colors">972.694.6407</a></p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+            <Link href="/privacy" className="text-gray-400 text-sm hover:text-yellow-400 transition-colors">Privacy</Link>
+            <Link href="/terms" className="text-gray-400 text-sm hover:text-yellow-400 transition-colors">Terms</Link>
             <Link href="/resources" className="text-gray-400 text-sm hover:text-yellow-400 transition-colors">All Resources</Link>
             <Link href="/" className="text-gray-400 text-sm hover:text-yellow-400 transition-colors">marssrealestate.com</Link>
           </div>
