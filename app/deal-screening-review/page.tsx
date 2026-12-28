@@ -61,7 +61,7 @@ const steps = [
   },
   {
     title: "Get your report.",
-    body: "Delivered within one business day of receiving the complete package.",
+    body: "Delivered within one business day of receiving the complete package. Deals that arrive after 3 PM Central, or on a weekend or holiday, are checked the next business day in the morning, and the one business day starts then.",
   },
 ];
 
@@ -152,6 +152,10 @@ export default function DealScreeningReviewPage() {
               <a href="#why-free" className={linkClass}>
                 How that works
               </a>
+            </p>
+            <p className="text-gray-400">
+              Deals that arrive after 3 PM Central, or on a weekend or holiday, are checked the next
+              business day in the morning.
             </p>
           </div>
 

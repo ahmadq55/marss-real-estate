@@ -38,6 +38,8 @@ const AUTO_RESPONSE_HTML = (name: string) => `
     <div style="color: #EAB308; font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 12px;">What Happens Next</div>
     <p style="color: #9ca3af; font-size: 13px; line-height: 1.6; margin: 0;">
       We review each inquiry against our acquisition criteria and follow up if there is a fit. We may ask for a few basic details. No offer or outcome is promised before adequate review.
+      <br/><br/>
+      Deals that arrive after 3 PM Central, or on a weekend or holiday, are checked the next business day in the morning.
     </p>
   </div>
 
