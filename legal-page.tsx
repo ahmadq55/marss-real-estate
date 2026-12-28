@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import { Navbar } from "@/navbar";
 import { Footer } from "@/footer";
 
-// Set to the day the pages go live, e.g. "January 2, 2027".
-const EFFECTIVE_DATE = "[date the page goes live]";
+// Update this whenever the privacy policy or terms change.
+const EFFECTIVE_DATE = "December 27, 2026";
 
 export const legalLinkClass = "text-yellow-400 underline underline-offset-2 hover:text-yellow-300";
 
