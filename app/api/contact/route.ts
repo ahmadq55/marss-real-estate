@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { buildDealAlert, DEAL_ALERT_SUBJECT, isDealRequest } from "@/lib/deal-alert";
 
 const DELIVERY_ERROR = "Your inquiry could not be sent. Please call 972-694-6407 or email support@marssrealestate.com.";
 
@@ -68,6 +69,7 @@ export async function POST(req: NextRequest) {
   const location = typeof body.location === "string" ? body.location.trim().slice(0, 120) : "";
   const revenueRange = typeof body.revenueRange === "string" ? body.revenueRange.trim().slice(0, 80) : "";
   const timeline = typeof body.timeline === "string" ? body.timeline.trim().slice(0, 80) : "";
+  const service = typeof body.service === "string" ? body.service.trim().slice(0, 80) : "";
   const source = typeof body.source === "string" ? body.source.trim().slice(0, 80) : "";
   const optionalRow = (label: string, value: string) =>
     value
@@ -138,6 +140,34 @@ export async function POST(req: NextRequest) {
   } catch {
     console.error("[contact] Lead notification request failed");
     return NextResponse.json({ ok: false, error: DELIVERY_ERROR }, { status: 502 });
+  }
+
+  // The lead email above is already delivered, so a failed alert is only logged.
+  const inquiry = {
+    name, email, phone, role, service, assetType, dealSize,
+    location, revenueRange, timeline, source, message,
+  };
+  if (isDealRequest(inquiry)) {
+    try {
+      const alertRes = await fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${RESEND_API_KEY}`,
+          "Content-Type": "application/json",
+        },
+        signal: AbortSignal.timeout(10000),
+        body: JSON.stringify({
+          from: sender,
+          to: [process.env.DEAL_ALERT_EMAIL || "support@marssrealestate.com"],
+          reply_to: email,
+          subject: DEAL_ALERT_SUBJECT,
+          text: buildDealAlert(inquiry),
+        }),
+      });
+      if (!alertRes.ok) console.error("[contact] Deal alert rejected", { status: alertRes.status });
+    } catch {
+      console.error("[contact] Deal alert request failed");
+    }
   }
 
   let acknowledgmentSent = false;

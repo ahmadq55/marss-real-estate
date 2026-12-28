@@ -112,6 +112,7 @@ export function Advisory() {
           email: form.email,
           phone: form.phone,
           role: "Advisory inquiry",
+          service: form.service,
           assetType: form.assetType,
           dealSize: form.dealSize,
           message,
