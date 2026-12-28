@@ -72,7 +72,7 @@ const newBreakdowns: Breakdown[] = [
       },
     ],
     ask: "The rent roll by site type, the trailing 12-month operating statement, the first loan's balance, rate and maturity, and the seller carry terms in writing.",
-    reelUrl: "https://www.instagram.com/reel/DhT-XDqptCX/",
+    reelUrl: "https://www.instagram.com/reel/DhebPJFhzgd/",
   },
   {
     number: 4,
