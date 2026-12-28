@@ -6,6 +6,7 @@ import { Download, CheckCircle, ArrowRight, FileText, BarChart3, Target } from "
 import { Button } from "@/button";
 import { Input } from "@/input";
 import { Label } from "@/label";
+import { FormLegalNote } from "@/form-legal-note";
 
 const checklistItems = [
   { icon: FileText, text: "24-Point Deal Screen (Go / No-Go Framework)" },
@@ -119,7 +120,7 @@ export function EmailOptin() {
                     className="bg-yellow-500 hover:bg-yellow-400 text-black font-bold tracking-wide w-full py-5">
                     {loading ? "Sending..." : <><span>Get Free Download</span><ArrowRight className="ml-2 h-4 w-4" /></>}
                   </Button>
-                  <p className="text-gray-400 text-xs">Instant access. No spam. We ask you before we share your information with anyone else.</p>
+                  <FormLegalNote>Instant access. No spam. We ask you before we share your information with anyone else.</FormLegalNote>
                 </form>
               )}
             </div>

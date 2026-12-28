@@ -6,6 +6,7 @@ import { Shield, Clock, Repeat, Wrench, CheckCircle, Send } from "lucide-react";
 import { Button } from "@/button";
 import { Input } from "@/input";
 import { Label } from "@/label";
+import { FormLegalNote } from "@/form-legal-note";
 import { Textarea } from "@/textarea";
 import {
   Select,
@@ -364,9 +365,9 @@ export function BrokerPartner() {
                 )}
               </Button>
               {error && <p className="text-red-400 text-sm text-center">{error}</p>}
-              <p className="text-gray-400 text-xs text-center">
+              <FormLegalNote>
                 We ask you before we share your information with anyone else. Broker compensation, where applicable, is discussed and documented in writing.
-              </p>
+              </FormLegalNote>
             </form>
           )}
         </motion.div>

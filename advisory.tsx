@@ -6,6 +6,7 @@ import { ArrowRight, BarChart3, FileText, TrendingUp, Users, CheckCircle, Send }
 import { Button } from "@/button";
 import { Input } from "@/input";
 import { Label } from "@/label";
+import { FormLegalNote } from "@/form-legal-note";
 import { Textarea } from "@/textarea";
 import {
   Select,
@@ -399,9 +400,9 @@ export function Advisory() {
                 )}
               </Button>
               {error && <p className="text-red-400 text-sm text-center">{error}</p>}
-              <p className="text-gray-400 text-xs text-center">
+              <FormLegalNote>
                 We aim to respond promptly once sufficient information is available. We ask you before we share your information with anyone else.
-              </p>
+              </FormLegalNote>
             </form>
           )}
         </motion.div>

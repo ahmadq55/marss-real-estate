@@ -37,6 +37,8 @@
     color: #f5f5f5;
   }
   html {
+    /* The site is already dark; stops phone browsers from recoloring it. */
+    color-scheme: dark;
     scroll-behavior: smooth;
   }
 }
