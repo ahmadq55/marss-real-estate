@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { AcademyPromo } from "@/academy-promo";
 import { AdviceDisclaimer } from "@/disclaimer";
 
 export const metadata: Metadata = {
@@ -164,7 +163,6 @@ export default function EquityCarryGuidePage() {
         </div>
       </div>
 
-      <AcademyPromo />
       <AdviceDisclaimer />
     </article>
   );
