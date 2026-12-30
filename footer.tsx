@@ -10,6 +10,7 @@ const company = [
   { label: "Buy Box", href: "/#buy-box" },
   { label: "How It Works", href: "/#process" },
   { label: "FAQ", href: "/#faq" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const audiences = [
@@ -113,7 +114,7 @@ export function Footer() {
             <div className="text-gray-400">Marss LLC. Acquisitions may be completed through affiliated entities, including ARMSS LLC, a subsidiary of Marss LLC.</div>
           </div>
           <div className="rounded-lg border border-[#161616] bg-[#0b0b0b] px-4 py-3">
-            <div className="text-gray-400 font-bold tracking-widest uppercase mb-1">Registration / EIN</div>
+            <div className="text-gray-400 font-bold tracking-widest uppercase mb-1">Company Registration</div>
             <div className="text-gray-400">Texas Registered Company</div>
           </div>
         </div>

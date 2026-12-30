@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { ArrowRight, Shield, Building, Users, TrendingUp, Warehouse, Tent, Building2, Hotel } from "lucide-react";
 import { Button } from "@/button";
 
@@ -44,40 +43,33 @@ export function Hero() {
         }}
       />
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 text-center">
-        <motion.div
-          initial={false}
+        <div
           className="inline-flex items-center gap-2 bg-yellow-500/10 border border-yellow-500/30 rounded-full px-4 py-1.5 mb-8"
         >
           <Shield className="h-3.5 w-3.5 text-yellow-400" />
           <span className="text-yellow-400 text-xs font-semibold tracking-widest uppercase">
             Texas-Focused · Select Markets Nationwide
           </span>
-        </motion.div>
-        <motion.h1
-          initial={false}
+        </div>
+        <h1
           className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6"
         >
           Real Estate{" "}
           <span className="text-yellow-400">Acquisitions</span>
-        </motion.h1>
-        <motion.p
-          initial={false}
+        </h1>
+        <p
           className="max-w-3xl mx-auto text-xl text-white font-medium leading-relaxed mb-4"
         >
           Texas-focused acquisitions. Select opportunities nationwide.
-        </motion.p>
-        <motion.p
-          initial={false}
+        </p>
+        <p
           className="max-w-3xl mx-auto text-lg text-white leading-relaxed mb-10"
         >
           Marss Real Estate sources, underwrites and acquires income-producing
           and value-add real estate, including businesses with seller-owned real estate included in the acquisition, with a transaction structure built around
           each asset and each owner&apos;s goals.
-        </motion.p>
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
+        </p>
+        <div
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14"
         >
           <a href="#contact">
@@ -91,11 +83,8 @@ export function Hero() {
               View Acquisition Criteria
             </Button>
           </a>
-        </motion.div>
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.35 }}
+        </div>
+        <div
           className="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl mx-auto mb-16"
         >
           {audiencePaths.map((path, i) => (
@@ -113,11 +102,8 @@ export function Hero() {
               </div>
             </a>
           ))}
-        </motion.div>
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.45 }}
+        </div>
+        <div
           className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-yellow-900/20 rounded-2xl overflow-hidden border border-yellow-900/30"
         >
           {categories.map((cat, i) => (
@@ -127,7 +113,7 @@ export function Hero() {
               <div className="text-xs text-gray-400 leading-relaxed">{cat.sub}</div>
             </a>
           ))}
-        </motion.div>
+        </div>
       </div>
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#0a0a0a] to-transparent pointer-events-none" />
     </section>

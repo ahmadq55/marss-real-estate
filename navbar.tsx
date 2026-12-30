@@ -15,7 +15,7 @@ const navLinks = [
   { href: "/#strategy", label: "Structures" },
   { href: "/#buy-box", label: "Buy Box" },
   { href: "/#faq", label: "FAQ" },
-  { href: "/#contact", label: "Contact" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Navbar() {
