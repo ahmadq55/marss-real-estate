@@ -1,4 +1,4 @@
-const ACADEMY_URL =
+export const ACADEMY_URL =
   "https://www.skool.com/equity-carry-academy-3337/about?ref=ada35b20dfb04c6f8cae5ac77f88d79f";
 
 /** Affiliate recommendation. The disclosure sits above the button so it is read first. */
