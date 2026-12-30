@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ACADEMY_URL } from "@/academy-promo";
 
 export function WorkbookPromo() {
   return (
@@ -15,6 +16,18 @@ export function WorkbookPromo() {
           </p>
           <p className="text-gray-300 text-sm mt-4">
             $50 for the workbook, or $100 with the playbook for your AI assistant.
+          </p>
+          <p className="text-gray-400 text-sm mt-4 leading-relaxed">
+            The workbook can also test an Equity Carry deal. To learn the method, see{" "}
+            <a
+              href={ACADEMY_URL}
+              target="_blank"
+              rel="noopener noreferrer sponsored"
+              className="text-yellow-400 underline hover:text-yellow-300"
+            >
+              Equity Carry Academy<span className="sr-only"> (opens in a new tab)</span>
+            </a>{" "}
+            (affiliate link: we may earn a commission if you join).
           </p>
         </div>
         <Link

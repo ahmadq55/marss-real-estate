@@ -81,7 +81,7 @@ export function About() {
             <div className="flex-1">
               <div className="text-white font-bold text-lg tracking-widest mb-0.5">MARSS REAL ESTATE</div>
               <p className="text-yellow-500 text-sm mb-3">Ahmad Qawasmeh &mdash; Founder &amp; Managing Principal</p>
-              <p className="text-gray-300 text-sm leading-relaxed mb-3 max-w-2xl">This platform connects Marss Real Estate with the people who move deals: property and business sellers seeking a credible buyer, brokers and agents who want a repeat partner that closes, and capital partners who want deal-level investment access.</p>
+              <p className="text-gray-300 text-sm leading-relaxed mb-3 max-w-2xl">This platform connects Marss Real Estate with the people who move deals: property and business sellers seeking a credible buyer, brokers and agents who want a clear first look at a deal, and capital partners who want deal-level investment access.</p>
               <div className="flex flex-wrap gap-2 mb-5">
                 {["Property Sellers", "Business Sellers", "Brokers & Agents", "Capital Partners", "JV Investors"].map((a) => (
                   <span key={a} className="text-xs font-medium text-yellow-300/90 bg-yellow-500/10 border border-yellow-500/20 rounded-full px-3 py-1">{a}</span>
