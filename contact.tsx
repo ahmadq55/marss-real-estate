@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 import { Send, CheckCircle, MapPin, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -94,6 +95,13 @@ export function Contact() {
           <p className="max-w-2xl mx-auto text-gray-400 text-lg leading-relaxed">
             Whether you have a qualified deal, want to explore a structure, or are looking to build a long-term
             partnership — we aim to respond promptly once sufficient information is available.
+          </p>
+          <p className="mt-4 text-gray-400 text-sm">
+            Just have a question?{" "}
+            <Link href="/contact" className="text-yellow-400 underline underline-offset-2 hover:text-yellow-300">
+              Use the contact form
+            </Link>
+            .
           </p>
         </motion.div>
 
