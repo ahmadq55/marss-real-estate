@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { NextSteps } from "@/next-steps";
 
 export const metadata: Metadata = {
   title: "How to Analyze a Business Acquisition in Under 15 Minutes | Marss Real Estate",
@@ -113,7 +114,7 @@ export default function AnalyzeBusinessAcquisitionPage() {
               <div key={item.q} className="border border-[#1f1f1f] bg-[#0d0d0d] rounded-xl p-5">
                 <p className="text-white font-medium text-sm mb-2">{item.q}</p>
                 <div className={`flex items-start gap-2 ${item.flag ? "text-red-400" : "text-yellow-400"}`}>
-                  <span className="shrink-0 mt-0.5">{item.flag ? "&#9888;" : "&#10097;"}</span>
+                  <span className="shrink-0 mt-0.5">{item.flag ? "\u26A0" : "\u2771"}</span>
                   <span className="text-xs">{item.gate}</span>
                 </div>
               </div>
@@ -134,6 +135,8 @@ export default function AnalyzeBusinessAcquisitionPage() {
             ))}
           </div>
         </section>
+
+        <NextSteps />
 
         <div className="border border-yellow-900/30 bg-gradient-to-br from-[#0d0900] to-[#0a0a0a] rounded-2xl p-8 mt-10">
           <div className="text-yellow-500 text-xs font-bold tracking-widest uppercase mb-2">Deal Scores Green or Yellow?</div>

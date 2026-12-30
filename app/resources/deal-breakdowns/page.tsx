@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { NextSteps } from "@/next-steps";
 
 export const metadata: Metadata = {
   title: "Deal Breakdowns | Marss Real Estate",
@@ -367,6 +368,8 @@ export default function DealBreakdownsPage() {
           </a>
         </div>
       </section>
+
+      <NextSteps />
 
       <div className="border border-yellow-900/30 bg-gradient-to-br from-[#0d0900] to-[#0a0a0a] rounded-2xl p-8">
         <div className="text-yellow-500 text-xs font-bold tracking-widest uppercase mb-2">Have a Listing?</div>

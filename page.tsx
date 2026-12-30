@@ -8,6 +8,7 @@ import { BusinessAcquisition } from "@/business-acquisition";
 const Strategy = dynamic(() => import("@/strategy").then((m) => m.Strategy));
 const BuyBox = dynamic(() => import("@/buy-box").then((m) => m.BuyBox));
 const Process = dynamic(() => import("@/process").then((m) => m.Process));
+const WorkbookPromo = dynamic(() => import("@/workbook-promo").then((m) => m.WorkbookPromo));
 const Advisory = dynamic(() => import("@/advisory").then((m) => m.Advisory));
 const BrokerPartner = dynamic(() => import("@/broker-partner").then((m) => m.BrokerPartner));
 const JvPartners = dynamic(() => import("@/jv-partners").then((m) => m.JvPartners));
@@ -29,6 +30,7 @@ export default function Home() {
       <Strategy />
       <BuyBox />
       <Process />
+      <WorkbookPromo />
       <Advisory />
       <BrokerPartner />
       <JvPartners />
