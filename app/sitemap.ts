@@ -19,6 +19,7 @@ const RESOURCE_PAGES = [
   "analyze-business-acquisition",
   "analyze-commercial-deal",
   "deal-breakdowns",
+  "equity-carry-guide",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
